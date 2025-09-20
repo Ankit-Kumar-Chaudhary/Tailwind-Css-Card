@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.button {
+  @apply pt-2 pr-4 pb-2 pl-4 ml-50 mr-50 mt-1.5  rounded-4xl hover:cursor-pointer bg-indigo-500 hover:bg-fuchsia-500 max-sm:m-0 max-sm:w-70;
+}
